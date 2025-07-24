@@ -1,1 +1,7 @@
-Welcome to the langrisser-russia wiki!
+# Langrisser Russia Wiki!
+
+- Скачать
+- Секреты
+- Версии
+- Прохождения
+- FAQ
