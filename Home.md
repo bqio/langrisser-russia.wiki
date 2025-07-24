@@ -1,1 +1,6 @@
-Welcome to the langrisser-russia wiki!
+![image](https://sun9-23.userapi.com/s/v1/if2/eXG_aOAJGX-8YowclLpZaHR8_Vz2l7Qn9ZAyyScbUitiB7d-fJDVlm7VviaTITPOANeY4BfZFPUYM_dJM4RmPUPN.jpg?quality=95&as=32x12,48x17,72x26,108x39,160x58,240x87,360x130,480x174,540x195,640x232,720x260,1080x391,1280x463,1440x521,2018x730&from=bu&cs=2018x0)
+- [Скачать](https://github.com/bqio/langrisser-russia/wiki/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C)
+- [Секреты](https://github.com/bqio/langrisser-russia/wiki/%D0%A1%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D1%8B)
+- [Версии](https://github.com/bqio/langrisser-russia/wiki/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8)
+- [Прохождения](https://www.youtube.com/channel/UCsWL6RT_o22ezj22Kl81TTg)
+- [FAQ](https://github.com/bqio/langrisser-russia/wiki/FAQ)
