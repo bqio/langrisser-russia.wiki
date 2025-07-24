@@ -1,5 +1,3 @@
-# Langrisser Russia Wiki!
-
 - Скачать
 - Секреты
 - Версии
