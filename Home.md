@@ -1,4 +1,4 @@
-- Скачать
+- [Скачать](https://github.com/bqio/langrisser-russia/wiki/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C)
 - Секреты
 - Версии
 - Прохождения
