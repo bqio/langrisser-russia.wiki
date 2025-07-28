@@ -10,6 +10,8 @@
 
 ## Luqman
 
+![image](https://sun9-65.userapi.com/s/v1/ig2/qNQYSsmQJMq4Xjh-1sdCMwKU1YdZWhbUIkmtiEb4_M5-dbSDO-4KHQwM_e9jTVUNo3QVXtaIchNmqm8PwRVmq5cN.jpg?quality=95&as=32x43,48x64,72x96,96x128&from=bu&cs=96x0)
+
 | 1           | 2             | 3                | 4         |
 |-------------|---------------|------------------|-----------|
 |             | **Swordsman** | **Sword Master** | **Adept** |
