@@ -1,0 +1,59 @@
+## Erwin
+
+| 1           | 2          | 3               | 4                 | 5                |
+|-------------|------------|-----------------|-------------------|------------------|
+|             |            |                 | Saint             |                  |
+|             |            | Bishop          | King              |                  |
+|             | Lord       | High Lord       | Sword Master      | Hero             |
+| **Fighter** | **Knight** | **High Lander** | **Knight Master** | **Royal Knight** |
+|             | Shaman     | Magic Knight    | Grand Knight      |                  |
+|             |            | Mage            | Silver Knight     |                  |
+|             |            |                 | Archmage          |                  |
+
+## Hein
+
+| 1           | 2            | 3            | 4            | 5           |
+|-------------|--------------|--------------|--------------|-------------|
+|             |              |              | High Priest  |             |
+|             |              | Priest       | Saint        |             |
+|             | Shaman       | Bishop       | Wizard       | Summoner    |
+| **Warlock** | **Sorcerer** | **Mage**     | **Archmage** | **Zarvera** |
+|             | Lord         | Magic Knight | Sage         |             |
+|             |              | High Lord    | Paladin      |             |
+|             |              |              | Sword Master |             |
+
+## Liana
+
+| 1          | 2          | 3            | 4               | 5         |
+|------------|------------|--------------|-----------------|-----------|
+|            |            |              | Archmage        |           |
+|            |            | Mage         | Silver Knight   |           |
+|            | Shaman     | Magic Knight | Paladin         | Summoner  |
+| **Cleric** | **Healer** | **Priest**   | **High Priest** | **Agent** |
+|            | Lord       | Bishop       | Wizard          | Zarvera   |
+|            |            | High Lord    | Sage            |           |
+|            |            |              | Saint           |           |
+
+## Scott
+
+| 1           | 2           | 3               | 4                 | 5               |
+|-------------|-------------|-----------------|-------------------|-----------------|
+|             |             |                 | Dragon Lord       |                 |
+|             |             | Dragon Knight   | Silver Knight     |                 |
+|             | Hawk Knight | Magic Knight    | Grand Knight      |                 |
+| **Fighter** | **Knight**  | **High Lander** | **Knight Master** | **Royal Guard** |
+|             | Lord        | Priest          | Paladin           |                 |
+|             |             | High Lord       | Sage              |                 |
+|             |             |                 | Saint             |                 |
+
+## Cherie
+
+| 1           | 2               | 3                 | 4               | 5                 |
+|-------------|-----------------|-------------------|-----------------|-------------------|
+|             |                 |                   | Saint           |                   |
+|             |                 | High Lord         | Ranger          | High Master       |
+|             | Lord            | Unicorn Knight    | Paladin         |                   |
+| **Fighter** | **Hawk Knight** | **Dragon Knight** | **Dragon Lord** | **Dragon Master** |
+|             | Shaman          | Bishop            | Silver Knight   | Princess          |
+|             |                 | Mage              | Wizard          |                   |
+|             |                 |                   | Archmage        |                   |
