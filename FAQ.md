@@ -12,7 +12,7 @@
 
 ### Langrisser: Hikari no Matsuei (PCE)
 
-* Ветки развития
+* [Ветки развития](https://github.com/bqio/langrisser-russia/wiki/Langrisser:-Hikari-no-Matsuei-%E2%80%90-%D0%92%D0%B5%D1%82%D0%BA%D0%B8-%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D1%8F)
 * Классы
 
 ### Langrisser I (PC/SS/PS)
