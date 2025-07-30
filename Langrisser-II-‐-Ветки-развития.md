@@ -31,7 +31,7 @@ Warlock--> Shaman & Sorcerer & Lord;
 Shaman --> Priest & Bishop & Mage;
 Sorcerer --> Bishop & Mage & MagicKnight["Magic Knight"];
 Lord --> Mage & MagicKnight & HighLord["High Lord"];
-Priest --> HighPriest["Hight Priest"] & Saint & Wizard;
+Priest --> HighPriest["High Priest"] & Saint & Wizard;
 Bishop --> Saint & Wizard & Archmage;
 Mage --> Wizard & Archmage & Sage;
 MagicKnight --> Archmage & Sage & Paladin;
