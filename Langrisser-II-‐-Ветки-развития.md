@@ -2,6 +2,51 @@
 
 <img align="right" src="https://github.com/user-attachments/assets/77edc3c5-449b-4957-83a3-a108f0261e04" />
 
+```mermaid
+flowchart LR;
+
+Fighter-->Lord;
+Fighter-->Knight;
+Fighter-->Shaman;
+
+Lord-->Bishop;
+Lord-->HighLord{High Lord};
+Lord-->Highlander;
+
+Knight-->HighLord{High Lord};
+Knight-->Highlander;
+Knight-->MagicKnight{Magic Knight};
+
+Shaman-->Highlander;
+Shaman-->MagicKnight{Magic Knight};
+Shaman-->Mage;
+
+Bishop-->Saint;
+Bishop-->King;
+Bishop-->SwordMaster{Sword Master};
+
+HighLord{High Lord}-->King;
+HighLord{High Lord}-->SwordMaster{Sword Master};
+HighLord{High Lord}-->KnightMaster{Knight Master};
+
+
+Highlander-->SwordMaster{Sword Master};
+Highlander-->KnightMaster{Knight Master};
+Highlander-->GrandKnight{Grand Knight};
+
+MagicKnight{Magic Knight}-->KnightMaster{Knight Master};
+MagicKnight{Magic Knight}-->GrandKnight{Grand Knight};
+MagicKnight{Magic Knight}-->SilverKnight{Silver Knight};
+
+Mage-->GrandKnight{Grand Knight};
+Mage-->SilverKnight{Silver Knight};
+Mage-->Archmage;
+
+SwordMaster{Sword Master}-->Hero;
+
+KnightMaster{Knight Master}-->RoyalGuard{Royal Guard};
+```
+
 | 1           | 2          | 3               | 4                 | 5                |
 |-------------|------------|-----------------|-------------------|------------------|
 |             |            |                 | Saint             |                  |
