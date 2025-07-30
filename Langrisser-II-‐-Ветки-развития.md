@@ -8,58 +8,78 @@ flowchart LR;
 
 Fighter --> Lord & Knight & Shaman;
 Lord --> Bishop & HighLord["High Lord"] & Highlander;
-Knight --> HighLord["High Lord"] & Highlander & MagicKnight["Magic Knight"];
-Shaman --> Highlander & MagicKnight["Magic Knight"] & Mage;
-Bishop --> Sait & King & SwordMaster["Sword Master"];
-HighLord["High Lord"] --> King & SwordMaster["Sword Master"] & KnightMaster["Knight Master"];
-Highlander --> SwordMaster["Sword Master"] & KnightMaster["Knight Master"] & GrandKnight["Grand Knight"];
-MagicKnight["Magic Knight"] --> KnightMaster["Knight Master"] & GrandKnight["Grand Knight"] & SilverKnight["Silver Knight"];
-Mage --> GrandKnight["Grand Knight"] & SilverKnight["Silver Knight"] & Archmage;
-SwordMaster["Sword Master"] --> Hero;
-KnightMaster["Knight Master"] --> RoyalGuard["Royal Guard"];
+Knight --> HighLord & Highlander & MagicKnight["Magic Knight"];
+Shaman --> Highlander & MagicKnight & Mage;
+Bishop --> Saint & King & SwordMaster["Sword Master"];
+HighLord --> King & SwordMaster & KnightMaster["Knight Master"];
+Highlander --> SwordMaster & KnightMaster & GrandKnight["Grand Knight"];
+MagicKnight --> KnightMaster & GrandKnight & SilverKnight["Silver Knight"];
+Mage --> GrandKnight & SilverKnight & Archmage;
+SwordMaster --> Hero;
+KnightMaster --> RoyalGuard["Royal Guard"];
 ```
 
 ## Hein
 
-<img align="right" src="https://github.com/user-attachments/assets/03cabe24-d9c1-4bab-828e-f830cfe27fd2" />
+<img src="https://github.com/user-attachments/assets/03cabe24-d9c1-4bab-828e-f830cfe27fd2" />
 
-| 1           | 2            | 3            | 4            | 5           |
-|-------------|--------------|--------------|--------------|-------------|
-|             |              |              | High Priest  |             |
-|             |              | Priest       | Saint        |             |
-|             | Shaman       | Bishop       | Wizard       | Summoner    |
-| **Warlock** | **Sorcerer** | **Mage**     | **Archmage** | **Zarvera** |
-|             | Lord         | Magic Knight | Sage         |             |
-|             |              | High Lord    | Paladin      |             |
-|             |              |              | Sword Master |             |
+```mermaid
+flowchart LR;
+%%{init: {"flowchart": {"padding": 1.5}}}%%
 
+Warlock--> Shaman & Sorcerer & Lord;
+Shaman --> Priest & Bishop & Mage;
+Sorcerer --> Bishop & Mage & MagicKnight["Magic Knight"];
+Lord --> Mage & MagicKnight & HighLord["High Lord"];
+Priest --> HighPriest["Hight Priest"] & Saint & Wizard;
+Bishop --> Saint & Wizard & Archmage;
+Mage --> Wizard & Archmage & Sage;
+MagicKnight --> Archmage & Sage & Paladin;
+HighLord --> Sage & Paladin & SwordMaster["Sword Master"];
+Wizard --> Summoner;
+Archmage --> Zauberer;
+```
 ## Liana
 
-<img align="right" src="https://github.com/user-attachments/assets/65dbd7c8-4f9d-4623-8f88-b220e327e9c1" />
+<img src="https://github.com/user-attachments/assets/65dbd7c8-4f9d-4623-8f88-b220e327e9c1" />
 
-| 1          | 2          | 3            | 4               | 5         |
-|------------|------------|--------------|-----------------|-----------|
-|            |            |              | Archmage        |           |
-|            |            | Mage         | Silver Knight   |           |
-|            | Shaman     | Magic Knight | Paladin         | Summoner  |
-| **Cleric** | **Healer** | **Priest**   | **High Priest** | **Agent** |
-|            | Lord       | Bishop       | Wizard          | Zarvera   |
-|            |            | High Lord    | Sage            |           |
-|            |            |              | Saint           |           |
+```mermaid
+flowchart LR;
+%%{init: {"flowchart": {"padding": 1.5}}}%%
+
+Cleric --> Shaman & Healer & Lord;
+Shaman --> Mage & MagicKnight["Magic Knight"] & Priest;
+Healer --> MagicKnight & Priest & Bishop;
+Lord --> Priest & Bishop & HighLord["High Lord"];
+Mage --> Archmage & SilverKnight["Silver Knight"] & Paladin;
+MagicKnight --> SilverKnight & Paladin & HighPriest["High Priest"];
+Priest --> Paladin & HighPriest & Wizard;
+Bishop --> HighPriest & Wizard & Sage;
+HighLord --> Wizard & Sage & Saint;
+Paladin --> Summoner;
+HighPriest --> Agent;
+Wizard --> Zauberer;
+```
 
 ## Scott
 
-<img align="right" src="https://github.com/user-attachments/assets/d3015fb3-ac59-410e-b232-d50e16495231" />
+<img src="https://github.com/user-attachments/assets/d3015fb3-ac59-410e-b232-d50e16495231" />
 
-| 1           | 2           | 3               | 4                 | 5               |
-|-------------|-------------|-----------------|-------------------|-----------------|
-|             |             |                 | Dragon Lord       |                 |
-|             |             | Dragon Knight   | Silver Knight     |                 |
-|             | Hawk Knight | Magic Knight    | Grand Knight      |                 |
-| **Fighter** | **Knight**  | **High Lander** | **Knight Master** | **Royal Guard** |
-|             | Lord        | Priest          | Paladin           |                 |
-|             |             | High Lord       | Sage              |                 |
-|             |             |                 | Saint             |                 |
+```mermaid
+flowchart LR;
+%%{init: {"flowchart": {"padding": 1.5}}}%%
+
+Fighter --> HawkKnight["Hawk Knight"] & Knight & Lord;
+HawkKnight --> DragonKnight["Dragon Knight"] & MagicKnight["Magic Knight"] & Highlander;
+Knight --> MagicKnight & Highlander & Priest;
+Lord --> Highlander & Priest & HighLord["High Lord"];
+DragonKnight --> DragonLord["Dragon Lord"] & SilverKnight["Silver Knight"] & GrandKnight["Grand Knight"];
+MagicKnight --> SilverKnight & GrandKnight & KnightMaster["Knight Master"];
+Highlander --> GrandKnight & KnightMaster & Paladin;
+Priest --> KnightMaster & Paladin & Sage;
+HighLord --> Paladin & Sage & Saint;
+KnightMaster --> RoyalGuard["Royal Guard"];
+```
 
 ## Cherie
 
