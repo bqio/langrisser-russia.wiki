@@ -4,6 +4,7 @@
 
 ```mermaid
 flowchart LR;
+%%{init: {"flowchart": {"padding": 1.5}}}%%
 
 Fighter --> Lord & Knight & Shaman;
 Lord --> Bishop & HighLord["High Lord"] & Highlander;
