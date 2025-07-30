@@ -1,6 +1,6 @@
 ## Erwin
 
-<img align="right" src="https://github.com/user-attachments/assets/77edc3c5-449b-4957-83a3-a108f0261e04" />
+<img src="https://github.com/user-attachments/assets/77edc3c5-449b-4957-83a3-a108f0261e04" />
 
 ```mermaid
 flowchart LR;
