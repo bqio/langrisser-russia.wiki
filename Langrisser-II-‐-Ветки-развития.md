@@ -137,7 +137,7 @@ HawkKnight --> MagicKnight & DragonKnight & Bishop;
 Healer --> DragonKnight & Bishop & Priest;
 HighLord --> Saint & SwordMaster["Sword Master"] & Paladin;
 MagicKnight --> SwordMaster & Paladin & DragonLord["Dragon Lord"];
-DragonKnight --> Paladin & DragoLord & SilverKnight["Silver Knight"];
+DragonKnight --> Paladin & DragonLord & SilverKnight["Silver Knight"];
 Bishop --> DragonLord & SilverKnight & Wizard;
 Priest --> SilverKnight & Wizard & HighPriest["High Priest"];
 DragonLord --> DragonMaster["Dragon Master"];
