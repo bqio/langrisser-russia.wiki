@@ -165,28 +165,42 @@ Archmage --> Zauberer;
 ```
 ## Jessica
 
-<img align="right" src="https://github.com/user-attachments/assets/118ce2cd-4864-49e8-ace9-340fe88822a8" />
+<img src="https://github.com/user-attachments/assets/118ce2cd-4864-49e8-ace9-340fe88822a8" />
 
-| 1           | 2            | 3            | 4            | 5           |
-|-------------|--------------|--------------|--------------|-------------|
-|             |              |              | High Priest  |             |
-|             |              | Priest       | Saint        |             |
-|             | Healer       | Bishop       | Wizard       |             |
-| **Warlock** | **Sorcerer** | **Mage**     | **Archmage** | **Zarvera** |
-|             | Lord         | Magic Knight | Sage         | Summoner    |
-|             |              | High Lord    | Paladin      |             |
-|             |              |              | Sword Master |             |
+```mermaid
+flowchart LR;
+%%{init: {"flowchart": {"padding": 1.5}}}%%
+
+Warlock --> Healer & Sorcerer & Lord;
+Healer --> Priest & Bishop & Mage;
+Lord --> Mage & MagicKnight["Magic Knight"] & HighLord["High Lord"];
+Priest --> HighPriest["High Priest"] & Saint & Wizard;
+Bishop --> Saint & Wizard & Archmage;
+Mage --> Wizard & Archmage & Sage;
+MagicKnight --> Archmage & Sage & Paladin;
+HighLord --> Sage & Paladin & SwordMaster["Sword Master"];
+Archmage --> Zauberer;
+Sage --> Summoner;
+```
 
 ## Lana
 
-<img align="right" src="https://github.com/user-attachments/assets/f4fc6027-9966-49ab-9a97-a9d34c530b0f" />
+<img src="https://github.com/user-attachments/assets/f4fc6027-9966-49ab-9a97-a9d34c530b0f" />
 
-| 1          | 2          | 3            | 4             | 5           |
-|------------|------------|--------------|---------------|-------------|
-|            |            |              | Archmage      |             |
-|            |            | Mage         | Silver Knight |             |
-|            | Shaman     | Magic Knight | Paladin       | Summoner    |
-| **Cleric** | **Healer** | **Priest**   | High Priest   | Agent       |
-|            | Lord       | Bishop       | **Wizard**    | **Zarvera** |
-|            |            | High Lord    | Sage          |             |
-|            |            |              | Saint         |             |
+```mermaid
+flowchart LR;
+%%{init: {"flowchart": {"padding": 1.5}}}%%
+
+Cleric --> Shaman & Healer & Lord;
+Shaman --> Mage & MagicKnight["Magic Knight"] & Priest;
+Healer --> MagicKnight & Priest & Bishop;
+Lord --> Priest & Bishop & HighLord["High Lord"];
+Mage --> Archmage & SilverKnight["Silver Knight"] & Paladin;
+MagicKnight --> SilverKnight & Paladin & HighPriest["High Priest"];
+Priest --> Paladin & HighPriest & Wizard;
+Bishop --> HighPriest & Wizard & Sage;
+HighLord --> Wizard & Sage & Saint;
+Paladin --> Summoner;
+HighPriest --> Agent;
+Wizard --> Zauberer;
+```
