@@ -5,57 +5,18 @@
 ```mermaid
 flowchart LR;
 
-Fighter-->Lord;
-Fighter-->Knight;
-Fighter-->Shaman;
-
-Lord-->Bishop;
-Lord-->HighLord{High Lord};
-Lord-->Highlander;
-
-Knight-->HighLord{High Lord};
-Knight-->Highlander;
-Knight-->MagicKnight{Magic Knight};
-
-Shaman-->Highlander;
-Shaman-->MagicKnight{Magic Knight};
-Shaman-->Mage;
-
-Bishop-->Saint;
-Bishop-->King;
-Bishop-->SwordMaster{Sword Master};
-
-HighLord{High Lord}-->King;
-HighLord{High Lord}-->SwordMaster{Sword Master};
-HighLord{High Lord}-->KnightMaster{Knight Master};
-
-
-Highlander-->SwordMaster{Sword Master};
-Highlander-->KnightMaster{Knight Master};
-Highlander-->GrandKnight{Grand Knight};
-
-MagicKnight{Magic Knight}-->KnightMaster{Knight Master};
-MagicKnight{Magic Knight}-->GrandKnight{Grand Knight};
-MagicKnight{Magic Knight}-->SilverKnight{Silver Knight};
-
-Mage-->GrandKnight{Grand Knight};
-Mage-->SilverKnight{Silver Knight};
-Mage-->Archmage;
-
-SwordMaster{Sword Master}-->Hero;
-
-KnightMaster{Knight Master}-->RoyalGuard{Royal Guard};
+Fighter --> Lord & Knight & Shaman;
+Lord --> Bishop & HighLord["High Lord"] & Highlander;
+Knight --> HighLord["High Lord"] & Highlander & MagicKnight["Magic Knight"];
+Shaman --> Highlander & MagicKnight["Magic Knight"] & Mage;
+Bishop --> Sait & King & SwordMaster["Sword Master"];
+HighLord["High Lord"] --> King & SwordMaster["Sword Master"] & KnightMaster["Knight Master"];
+Highlander --> SwordMaster["Sword Master"] & KnightMaster["Knight Master"] & GrandKnight["Grand Knight"];
+MagicKnight["Magic Knight"] --> KnightMaster["Knight Master"] & GrandKnight["Grand Knight"] & SilverKnight["Silver Knight"];
+Mage --> GrandKnight["Grand Knight"] & SilverKnight["Silver Knight"] & Archmage;
+SwordMaster["Sword Master"] --> Hero;
+KnightMaster["Knight Master"] --> RoyalGuard["Royal Guard"];
 ```
-
-| 1           | 2          | 3               | 4                 | 5                |
-|-------------|------------|-----------------|-------------------|------------------|
-|             |            |                 | Saint             |                  |
-|             |            | Bishop          | King              |                  |
-|             | Lord       | High Lord       | Sword Master      | Hero             |
-| **Fighter** | **Knight** | **High Lander** | **Knight Master** | **Royal Knight** |
-|             | Shaman     | Magic Knight    | Grand Knight      |                  |
-|             |            | Mage            | Silver Knight     |                  |
-|             |            |                 | Archmage          |                  |
 
 ## Hein
 
