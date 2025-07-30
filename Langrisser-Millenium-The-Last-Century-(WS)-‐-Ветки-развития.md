@@ -1,6 +1,6 @@
 ## Zion
 
-![image](https://sun9-28.userapi.com/s/v1/ig2/cTNV3tLlGzI731EWI7mXzcqTRbbZq4DG1Xf4h0cjjxqNJPPJ4P9C7Jbt2nt86aXFwqFq6FtVCaa3KTI2RKiv0qre.jpg?quality=95&as=32x43,48x64,72x96,96x128&from=bu&cs=96x0)
+<img src="https://github.com/user-attachments/assets/1f0f0efe-6128-4727-a99b-41da41bc0e51" align="right" />
 
 | 1           | 2             | 3                | 4        |
 |-------------|---------------|------------------|----------|
@@ -10,7 +10,7 @@
 
 ## Luqman
 
-![image](https://sun9-65.userapi.com/s/v1/ig2/qNQYSsmQJMq4Xjh-1sdCMwKU1YdZWhbUIkmtiEb4_M5-dbSDO-4KHQwM_e9jTVUNo3QVXtaIchNmqm8PwRVmq5cN.jpg?quality=95&as=32x43,48x64,72x96,96x128&from=bu&cs=96x0)
+<img src="https://github.com/user-attachments/assets/6f31154a-33d1-4e7b-b020-0faeb5fa031d" align="right" />
 
 | 1           | 2             | 3                | 4         |
 |-------------|---------------|------------------|-----------|
@@ -20,7 +20,7 @@
 
 ## Alia
 
-![image](https://sun9-25.userapi.com/s/v1/ig2/SZZ-k3G36JdTW3GH9YVN3PS6vyJ7a_f-jRTYbWAYjiQjTpxVeE-9FJGZYWLVEw7GiQsuTjiINPrZM1HA2ePbCiVC.jpg?quality=95&as=32x43,48x64,72x96,96x128&from=bu&cs=96x0)
+<img src="https://github.com/user-attachments/assets/c2881089-b006-4efe-a898-73a409f17398" align="right" />
 
 | 1          | 2          | 3               | 4            |
 |------------|------------|-----------------|--------------|
@@ -30,7 +30,7 @@
 
 ## Ilia
 
-![image](https://sun9-88.userapi.com/s/v1/ig2/qahsW7zWdYEE-OAYPzwoGmlNtS5sX47W5ExKnjxU6Xz8g3NP-PBi6Hn3Sg9Hekth_ZtaJlBpnYtQj9v55I0P2yYg.jpg?quality=95&as=32x42,48x63,72x94,96x126&from=bu&cs=96x0)
+<img src="https://github.com/user-attachments/assets/63a97b38-294e-41e8-afad-22f8c33dc6ee" align="right" />
 
 | 1            | 2          | 3          | 4               |
 |--------------|------------|------------|-----------------|
@@ -40,7 +40,7 @@
 
 ## Épée
 
-![image](https://sun9-64.userapi.com/s/v1/ig2/hVjOAHaa7eQO2-n9xe8gHMvpsQicXW8I19iWUq4m3lUymaj-P65BuYTMjzgwaAo4ysPYHVocJknkYwIeIl1QTPkK.jpg?quality=95&as=32x43,48x64,72x96,96x128&from=bu&cs=96x0)
+<img src="https://github.com/user-attachments/assets/e501a162-67d4-4ddd-b30d-1a6f58e0b255" align="right" />
 
 | 1            | 2          | 3          |
 |--------------|------------|------------|
@@ -50,7 +50,7 @@
 
 ## Estoc
 
-![image](https://sun9-16.userapi.com/s/v1/ig2/BLQ2QX4A8SJogmGRtad4v2Svio1qdaqmbGbYPOY5UBR8NtrViMCGw_4gDG4_s6Nt9ILt1GarKDS9rZzTsT2mB1wT.jpg?quality=95&as=32x43,48x64,72x96,96x128&from=bu&cs=96x0)
+<img src="https://github.com/user-attachments/assets/c0b7d5d5-aeb3-4bf1-8fab-19f08b03020c" align="right" />
 
 | 1          | 2         | 3           |
 |------------|-----------|-------------|
@@ -60,7 +60,7 @@
 
 ## Flail
 
-![image](https://sun9-34.userapi.com/s/v1/ig2/wf4lSvq_whUkKFbU2Ubyd8Jg13_DabfIw3V1a8O1nPWE7zYaFvLKBPlBCKHf-afwDAZSCjs6iTj5idnbqF3nSIVm.jpg?quality=95&as=32x43,48x64,72x96,96x128&from=bu&cs=96x0)
+<img src="https://github.com/user-attachments/assets/58ac13ef-e218-4b55-a592-fd17eb4755ad" align="right" />
 
 | 1          | 2                 |
 |------------|-------------------|
@@ -68,7 +68,7 @@
 
 ## Mukhtar
 
-![image](https://sun9-43.userapi.com/s/v1/ig2/O2PzzlZdovWiFVt8DZ2myEGuIOJ06UvDdJGfJBsSht12haB7ayUSqlOfJgZBqAolKWOezRrb0sdKJqMhk29mm-jB.jpg?quality=95&as=32x43,48x64,72x96,96x128&from=bu&cs=96x0)
+<img src="https://github.com/user-attachments/assets/cdd375c5-b30b-4ef3-a355-ef5a657408bc" align="right" />
 
 | 1           | 2            |
 |-------------|--------------|
@@ -76,7 +76,7 @@
 
 ## August
 
-![image](https://sun9-32.userapi.com/s/v1/ig2/Ry5Tzv_K4exEA3yXWxSSBPXjI_NXLaSaFG5g5L_0de38Od5nLmjLAuhGOchudp1OcQYVnsHCoIKxnCjRTXMK4BK8.jpg?quality=95&as=32x43,48x64,72x96,96x128&from=bu&cs=96x0)
+<img src="https://github.com/user-attachments/assets/0f29c6db-1aaf-40f1-99a8-a863978d29d4" align="right" />
 
 | 1             | 2           |
 |---------------|-------------|
@@ -84,7 +84,7 @@
 
 ## Argue
 
-![image](https://sun9-83.userapi.com/s/v1/ig2/M0LbeZrXkz7BbmdiAGqes-PwpvdsM8vMp9ds-nT94SYyo0FFFJPGXMFNGwNkUZC8BiAu0f9vm4yJ3fdI4ypdQzSP.jpg?quality=95&as=32x43,48x64,72x96,96x128&from=bu&cs=96x0)
+<img src="https://github.com/user-attachments/assets/3fd05a98-6dd0-4a21-b467-09fd1df8374d" align="right" />
 
 | 1          | 2          |
 |------------|------------|
@@ -92,7 +92,7 @@
 
 ## Tiana
 
-![image](https://sun9-50.userapi.com/s/v1/ig2/UPle0Pm7f4QItYLkYaoCpQm3pGJY40C_dWvWmHGuyOSeetcTRxceXx89YI6MXR82b1Kw6rLlAf_WK7JtqM_GWUj5.jpg?quality=95&as=32x43,48x64,72x96,96x128&from=bu&cs=96x0)
+<img src="https://github.com/user-attachments/assets/ce7b67f6-a998-45fe-923a-0f6143575386" align="right" />
 
 | 1               |
 |-----------------|
